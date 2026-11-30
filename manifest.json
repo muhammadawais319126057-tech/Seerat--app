@@ -1,0 +1,21 @@
+{
+  "name": "Seerat-un-Nabi ﷺ",
+  "short_name": "Seerat",
+  "description": "Seerat-un-Nabi ﷺ — 200 safhay ki mukammal kitab, offline app",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0d7a4f",
+  "theme_color": "#0d7a4f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
